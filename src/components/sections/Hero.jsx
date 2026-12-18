@@ -11,7 +11,7 @@ function Hero() {
                         <div className="row">
                             <div className="left" data-aos="fade-right" data-aos-duration="1000" data-aos-offset="300">
                                 <p className="hero-eyebrow">Devraj Jaiswal <span>| Ghaziabad, India</span></p>
-                                <h1>Full stack developer building useful web applications.</h1>
+                                <h1>Full stack developer</h1>
                                 <p className="hero-copy">
                                     I work across backend services, APIs, and responsive interfaces. Recent projects include web applications and platform connections.
                                     I&apos;m open to full stack and backend opportunities.

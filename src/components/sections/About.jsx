@@ -18,7 +18,7 @@ function About() {
 
                             <div className="about-copy">
                                 <p>
-                                    I&apos;m a full stack developer with 2+ years of professional experience building web applications, APIs, and integrations.
+                                    I&apos;m a full stack developer with around 1.5 years of professional experience building web applications, APIs, and integrations.
                                     I enjoy work that connects backend services and data with useful features in the interface.
                                 </p>
                                 <p>
